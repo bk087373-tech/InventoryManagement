@@ -1,0 +1,23 @@
+
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# NuGet
+*.nupkg
+
+# Logs
+*.log
+
+# Configuration and secrets
+appsettings.json
+appsettings.Development.json
+.env
+
+# Git
+.git/
